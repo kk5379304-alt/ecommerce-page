@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My E-Commerce Product Page</title>
+    
+</head>
+<body>
+
+    <header>
+        <h1>Electronic Store</h1>
+    </header>
+
+    <main class="container">
+       <div class="product-image">
+            <img src= "C:\ecommerce-page\assests\product1.jpg.jpeg" alt="Product Image">
+        </div>
+        <div class="product-details">
+            <h2>OnePlus Headphones</h2>
+            <p class="price">Rs 3000</p>
+            <p class="description">
+                Experience premium sound quality with our stylish headphones. 
+                Designed for comfort and built to last, these headphones are perfect for music lovers.
+            </p>
+            <a href="#" class="btn">Add to Cart</a>
+        </div>
+       
+
+
+       <div class="product-image">
+              <img src="C:\ecommerce-page\assests\product2.jpg.jpeg" alt="Product Image">
+        </div>
+        <div class="product-details">
+            <h2>OnePlus Headphones</h2>
+            <p class="price">Rs 2500</p>
+            <p class="description">
+                Experience premium sound quality with our stylish headphones. 
+                Designed for comfort and built to last, these headphones are perfect for music lovers.
+            </p>
+            <a href="#" class="btn">Add to Cart</a>
+        </div>
+       
+
+
+
+       <div class="product-image">
+            <img src= "C:\ecommerce-page\assests\product3.jpg.jpeg" alt="Product Image">
+        </div>
+        <div class="product-details">
+            <h2>OnePlus Headphones</h2>
+            <p class="price">Rs 5000</p>
+            <p class="description">
+                Experience premium sound quality with our stylish headphones. 
+                Designed for comfort and built to last, these headphones are perfect for music lovers.
+            </p>
+            <a href="#" class="btn">Add to Cart</a>
+        </div>
+       
+
+
+       <div class="product-image">
+            <img src="C:\ecommerce-page\assests\product4.jpg.jpeg" alt="Product Image">
+        </div>
+        <div class="product-details">
+            <h2>Apple Headphones</h2>
+            <p class="price">Rs 11000</p>
+            <p class="description">
+                Experience premium sound quality with our stylish headphones. 
+                Designed for comfort and built to last, these headphones are perfect for music lovers.
+            </p>
+            <a href="#" class="btn">Add to Cart</a>
+        </div>
+       
+      c:\image\product1.jpg.jpeg c:\image\product2.jpg.jpeg c:\image\product3.jpg.jpeg c:\image\product4.jpg.jpeg
+
+
+
+    </main>
+    <footer>
+        <p>&copy; 2026 My Online Store. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
